@@ -1,0 +1,1 @@
+Aepp object is injected to every page in the browser. With this object you can comunicate with the extension - send AE, calling contract methods, etc
