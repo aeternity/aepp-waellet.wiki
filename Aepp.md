@@ -44,7 +44,8 @@ if connection is established:
 
 if transaction is successful:
 
-```{
+```
+{
 	id: "b6d75a54-111d-4835-88f3-ba5ff4399285",   
 	jsonrpc: "2.0",   
 	method: "aeppMessage",   
@@ -64,7 +65,8 @@ if transaction is successful:
 	   }   
 	},   
 	resolve: true   
-}```
+}
+```
 
 If transaction failed appropriate error message is returned
 
