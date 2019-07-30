@@ -25,14 +25,14 @@ if connection is canceled:
 }
 ```
 
-if connection is established:
+if the connection is established:
 ```
-{
-	id: "452d74d1-a25f-4635-b497-6b5165714108",
-	jsonrpc: "2.0",
-	message: "Connection established",
-	method: "aeppMessage",
-	resolve: true
+{  
+  "id":"452d74d1-a25f-4635-b497-6b5165714108",
+  "jsonrpc":"2.0",
+  "message":"Connection established",
+  "method":"aeppMessage",
+  "resolve":true
 }
 ```
 
@@ -42,7 +42,7 @@ if connection is established:
 
 **Result (promise):**
 
-if transaction is successfull:
+if the transaction is successful:
 
 `{`
 	`id: "b6d75a54-111d-4835-88f3-ba5ff4399285".`
