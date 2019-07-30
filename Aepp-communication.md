@@ -124,6 +124,9 @@ Aepp.request.contractCallStatic({
 	params:[]
 })
 ```
+
+**Result (promise):**
+
 If call failed appropriate error message is returned
 ```
 {
