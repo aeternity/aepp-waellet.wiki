@@ -28,11 +28,11 @@ if connection is canceled:
 if connection is established:
 ```
 {  
-  "id":"452d74d1-a25f-4635-b497-6b5165714108",
-  "jsonrpc":"2.0",
-  "message":"Connection established",
-  "method":"aeppMessage",
-  "resolve":true
+	id:"452d74d1-a25f-4635-b497-6b5165714108",
+	jsonrpc:"2.0",
+	message:"Connection established",
+	method:"aeppMessage",
+	resolve:true
 }
 ```
 
