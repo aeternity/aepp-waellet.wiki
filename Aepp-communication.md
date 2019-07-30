@@ -93,6 +93,14 @@ If transaction failed appropriate error message is returned
 For iteracting with smart contract there are two methods available **contractCallStatic** and **contractCall**. The first method is used to call not statefull methods (doesn't modify the state of the contract ) and the second is used to call statefull methods (modify the state of the contract)
 
 ## Aepp.request.contractCallStatic
-
+**Example**
+```
+Aepp.request.contractCallStatic({
+	source:"Contract Source Code",
+	address:"Deployed contract address",
+	method:"Contract method",
+	params:[]
+})
+```
 
 ## Aepp.request.contractCall
