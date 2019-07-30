@@ -3,7 +3,8 @@ In order for a webpage (assuming but not limited to decentralized application) w
 1. First the page should ask the user for confirmation and authorization of the connection.
 Example call for connection authorization:
 
-Example
+**Example**
+
 ```Aepp.request.connect()```
 
 Result (promise):
@@ -38,8 +39,9 @@ if connection is established:
 ```
 
 2. The page can invoke a transaction signature request from the user like so:
+**Example**
 
-`Aepp.request.sign({recipientId:"ak_2DDLbYBhHcuAzNg5Un853NRbUr8JVjZeMc6mTUpwmiVzA4ic6X", amount: 0.01})`
+```Aepp.request.sign({recipientId:"ak_2DDLbYBhHcuAzNg5Un853NRbUr8JVjZeMc6mTUpwmiVzA4ic6X", amount: 0.01})```
 
 **Result (promise):**
 
