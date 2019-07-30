@@ -110,6 +110,7 @@ Aepp.request.contractCallStatic({
 ```
 
 ## Aepp.request.contractCall
+**Example**
 
 ```
 Aepp.request.contractCall({
