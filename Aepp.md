@@ -9,7 +9,8 @@ Result (promise):
 
 if connection is canceled:
 
-`{
+```
+{
 	error: {
 		code: 1
 		data: {request: {}}
@@ -19,13 +20,16 @@ if connection is canceled:
 	jsonrpc: "2.0",
 	method: "aeppMessage",
 	resolve: true
-}`
+}
+```
 
 if connection is established:
-`{`
-	`id: "452d74d1-a25f-4635-b497-6b5165714108",`
-	`jsonrpc: "2.0",`
-	`message: "Connection established",`
-	`method: "aeppMessage",`
-	`resolve: true`
-`}`
+```
+{
+	id: "452d74d1-a25f-4635-b497-6b5165714108",
+	jsonrpc: "2.0",
+	message: "Connection established",
+	method: "aeppMessage",
+	resolve: true
+}
+```
