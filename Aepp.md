@@ -70,7 +70,8 @@ if transaction is successful:
 
 If transaction failed appropriate error message is returned
 
-`{
+```
+{
 	error: {
 		code: 1, 
 		data: {}, 
@@ -80,7 +81,8 @@ If transaction failed appropriate error message is returned
 	jsonrpc: "2.0",
 	method: "aeppMessage",
 	resolve: true
-}`
+}
+```
 
 # Contract interaction
 
