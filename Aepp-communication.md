@@ -41,6 +41,12 @@ if connection is established:
 ## Aepp.request.sign
 The page can invoke a transaction signature request from the user like so:
 
+| Param | Type | Default |
+| --- | --- | --- |
+| [options] | `Object` | <code>{}</code> |
+| options.recipientId | `String` |  |
+| options.amount | `Int` |  |
+
 **Example**
 
 ```
@@ -107,6 +113,7 @@ For iteracting with smart contract there are two methods available **contractCal
 | options.address | `String` |  |
 | options.method | `String` |  |
 | [options.params] | `Array` |  |
+
 **Example**
 
 ```
@@ -119,6 +126,15 @@ Aepp.request.contractCallStatic({
 ```
 
 ## Aepp.request.contractCall
+
+| Param | Type | Default |
+| --- | --- | --- |
+| [options] | `Object` | <code>{}</code> |
+| options.source | `String` |  |
+| options.address | `String` |  |
+| options.method | `String` |  |
+| [options.params] | `Array` |  |
+
 **Example**
 
 ```
