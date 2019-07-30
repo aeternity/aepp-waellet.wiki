@@ -25,7 +25,7 @@ if connection is canceled:
 }
 ```
 
-if the connection is established:
+if connection is established:
 ```
 {  
   "id":"452d74d1-a25f-4635-b497-6b5165714108",
@@ -42,7 +42,7 @@ if the connection is established:
 
 **Result (promise):**
 
-if the transaction is successful:
+if transaction is successful:
 
 `{`
 	`id: "b6d75a54-111d-4835-88f3-ba5ff4399285".`
