@@ -102,7 +102,11 @@ For iteracting with smart contract there are two methods available **contractCal
 
 | Param | Type | Default |
 | --- | --- | --- |
-
+| [options] | `Object` | <code>{}</code> |
+| options.source | `String` |  |
+| options.address | `String` |  |
+| options.method | `String` |  |
+| [options.params] | `Array` |  |
 **Example**
 
 ```
