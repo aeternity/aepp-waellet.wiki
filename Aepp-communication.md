@@ -42,7 +42,12 @@ if connection is established:
 
 **Example**
 
-```Aepp.request.sign({recipientId:"ak_2DDLbYBhHcuAzNg5Un853NRbUr8JVjZeMc6mTUpwmiVzA4ic6X", amount: 0.01})```
+```
+Aepp.request.sign({
+	recipientId:"ak_2DDLbYBhHcuAzNg5Un853NRbUr8JVjZeMc6mTUpwmiVzA4ic6X",
+	amount: 0.01
+})
+```
 
 **Result (promise):**
 
