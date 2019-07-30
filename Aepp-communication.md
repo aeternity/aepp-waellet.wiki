@@ -7,7 +7,7 @@ Example call for connection authorization:
 
 ```Aepp.request.connect()```
 
-Result (promise):
+**Result (promise):**
 
 if connection is canceled:
 
