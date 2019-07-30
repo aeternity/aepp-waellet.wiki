@@ -4,8 +4,11 @@ In order for a webpage (assuming but not limited to decentralized application) w
 Example call for connection authorization:
 
 `Aepp.request.connect()`
+
 Result (promise):
-if connection is canceled
+
+if connection is canceled:
+
 `{
 	error: {
 		code: 1
@@ -17,3 +20,12 @@ if connection is canceled
 	method: "aeppMessage",
 	resolve: true
 }`
+
+if connection is established:
+`{`
+	`id: "452d74d1-a25f-4635-b497-6b5165714108",`
+	`jsonrpc: "2.0",`
+	`message: "Connection established",`
+	`method: "aeppMessage",`
+	`resolve: true`
+`}`
