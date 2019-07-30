@@ -11,15 +11,17 @@ if connection is canceled:
 
 ```
 {
-	error: {
-		code: 1
-		data: {request: {}}
-		message: "Connection canceled"
-	},
-	id: "0effd9f9-0521-4788-9818-ed7d86b0d9b2",
-	jsonrpc: "2.0",
-	method: "aeppMessage",
-	resolve: true
+  "error": {
+    "code": 1,
+    "data": {
+      "request": {}
+    },
+    "message": "Connection canceled"
+  },
+  "id": "0effd9f9-0521-4788-9818-ed7d86b0d9b2",
+  "jsonrpc": "2.0",
+  "method": "aeppMessage",
+  "resolve": true
 }
 ```
 
