@@ -1,5 +1,6 @@
 When a webpage is opened the extension is injecting an `Aepp` object in it. With this object you can comunicate with the extension - send AE, calling contract methods, etc
 In order for a webpage (assuming but not limited to decentralized application) wants to interact with the waellet extension it needs to perform 2 steps.
+## Aepp.request.connect
 1. First the page should ask the user for confirmation and authorization of the connection.
 Example call for connection authorization:
 
@@ -37,7 +38,7 @@ if connection is established:
 	resolve:true
 }
 ```
-
+## Aepp.request.sign
 2. The page can invoke a transaction signature request from the user like so:
 
 **Example**
