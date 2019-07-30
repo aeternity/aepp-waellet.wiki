@@ -104,3 +104,12 @@ Aepp.request.contractCallStatic({
 ```
 
 ## Aepp.request.contractCall
+
+```
+Aepp.request.contractCall({
+	source:"Contract Source Code",
+	address:"Deployed contract address",
+	method:"Contract method",
+	params:[]
+})
+```
