@@ -39,6 +39,7 @@ if connection is established:
 ```
 
 2. The page can invoke a transaction signature request from the user like so:
+
 **Example**
 
 ```Aepp.request.sign({recipientId:"ak_2DDLbYBhHcuAzNg5Un853NRbUr8JVjZeMc6mTUpwmiVzA4ic6X", amount: 0.01})```
