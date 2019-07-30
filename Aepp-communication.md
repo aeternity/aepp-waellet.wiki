@@ -100,7 +100,8 @@ For iteracting with smart contract there are two methods available **contractCal
 
 ## Aepp.request.contractCallStatic
 
-| Param | Type | Default | Description |
+| Param | Type | Default |
+| --- | --- | --- |
 
 **Example**
 
