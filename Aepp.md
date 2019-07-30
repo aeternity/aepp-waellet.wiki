@@ -3,3 +3,16 @@ In order for a webpage (assuming but not limited to decentralized application) w
 1. First the page should ask the user for confirmation and authorization of the connection.
 Example call for connection authorization:
 `Aepp.request.connect()`
+Result (promise):
+if connection is canceled
+`{
+	error: {
+		code: 1
+		data: {request: {}}
+		message: "Connection canceled"
+	},
+	id: "0effd9f9-0521-4788-9818-ed7d86b0d9b2",
+	jsonrpc: "2.0",
+	method: "aeppMessage",
+	resolve: true
+}`
