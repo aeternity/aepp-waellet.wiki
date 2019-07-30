@@ -124,6 +124,22 @@ Aepp.request.contractCallStatic({
 	params:[]
 })
 ```
+If call failed appropriate error message is returned
+```
+{
+	error: {
+		code: 1
+		data:{
+			request: {}
+		}
+		message: "Invalid contract interface"
+	},
+	id: "f00ac8d0-e122-458b-abf6-637d04b12a19",
+	jsonrpc: "2.0",
+	method: "aeppMessage",
+	resolve: true
+}
+```
 
 ## Aepp.request.contractCall
 
