@@ -44,27 +44,27 @@ if connection is established:
 
 if transaction is successful:
 
-`{`
-	`id: "b6d75a54-111d-4835-88f3-ba5ff4399285".`
-	`jsonrpc: "2.0".`
-	`method: "aeppMessage".`
-	`params: {`
-		`blockHash: "mh_2WciMwpAMjcC9mwyoP9hUvwJMR8yhGNQdErJxf4WPxcR5n4A8V", `
-		`blockHeight: 116966, `
-		`hash: "th_4rA8txtFUfqxnCCWyepVxUSJ2vr9NETchXN3yP9JcWeCAqVm7", `
-		`tx: {`
-			`amount: "1000000000000000",`
-			`fee: 17900000000000,`
-			`nonce: 699,`
-			`payload: "ba_Xfbg4g==",`
-			`recipientId: "ak_2dY7HSsxH3yGL5j7mNvYYjFGTZwqtLNyoLSSaymn1wLKFSneeQ",`
-			`senderId: "ak_2dY7HSsxH3yGL5j7mNvYYjFGTZwqtLNyoLSSaymn1wLKFSneeQ",`
-			`type: "SpendTx",`
-			`version: 1`
-		`}`
-	`},`
-	`resolve: true`
-`}`
+```{
+	id: "b6d75a54-111d-4835-88f3-ba5ff4399285",   
+	jsonrpc: "2.0",   
+	method: "aeppMessage",   
+	params: {   
+	   blockHash: "mh_2WciMwpAMjcC9mwyoP9hUvwJMR8yhGNQdErJxf4WPxcR5n4A8V",    
+	   blockHeight: 116966,    
+	   hash: "th_4rA8txtFUfqxnCCWyepVxUSJ2vr9NETchXN3yP9JcWeCAqVm7",    
+	   tx: {   
+		   amount: "1000000000000000",   
+		   fee: 17900000000000,   
+		   nonce: 699,   
+		   payload: "ba_Xfbg4g==",   
+		   recipientId: "ak_2dY7HSsxH3yGL5j7mNvYYjFGTZwqtLNyoLSSaymn1wLKFSneeQ",   
+		   senderId: "ak_2dY7HSsxH3yGL5j7mNvYYjFGTZwqtLNyoLSSaymn1wLKFSneeQ",   
+		   type: "SpendTx",   
+		   version: 1   
+	   }   
+	},   
+	resolve: true   
+}```
 
 If transaction failed appropriate error message is returned
 
